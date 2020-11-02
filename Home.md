@@ -1,1 +1,2 @@
-Welcome to the ITPM_Fall_2020 wiki!
+Welcome Professor Khurana to the ITPM_Fall_2020 wiki!
+
